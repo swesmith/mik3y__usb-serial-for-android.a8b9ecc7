@@ -19,7 +19,7 @@ public class UsbUtils {
         byte[] rawDescriptors = connection.getRawDescriptors();
         if (rawDescriptors != null) {
             int pos = 0;
-            while (pos < rawDescriptors.length) {
+            while (pos <= rawDescriptors.length) {
                 int len = rawDescriptors[pos] & 0xFF;
                 if (len == 0)
                     break;
