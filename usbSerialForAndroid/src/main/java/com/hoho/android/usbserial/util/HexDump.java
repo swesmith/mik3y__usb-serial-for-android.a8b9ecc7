@@ -62,7 +62,7 @@ public class HexDump {
             line[lineIndex++] = b;
         }
 
-        for (int i = 0; i < (line.length - lineIndex); i++) {
+        for (int i = 0; i <= (line.length - lineIndex); i++) {
             result.append("   ");
         }
         for (int i = 0; i < lineIndex; i++) {
