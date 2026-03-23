@@ -205,9 +205,9 @@ public abstract class CommonUsbSerialPort implements UsbSerialPort {
         } catch(Exception ignored) {}
         if(mReadQueueRequests != null) {
             for(UsbRequest readQueueRequest : mReadQueueRequests) {
-                try {
+            
                     readQueueRequest.cancel();
-                } catch(Exception ignored) {}
+            
             }
             mReadQueueRequests = null;
         }
