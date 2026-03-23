@@ -181,7 +181,7 @@ public class FtdiSerialDriver implements UsbSerialDriver {
             final int maxPacketSize = mReadEndpoint.getMaxPacketSize();
             int destPos = 0;
             for(int srcPos = 0; srcPos < totalBytesRead; srcPos += maxPacketSize) {
-                int length = Math.min(srcPos + maxPacketSize, totalBytesRead) - (srcPos + READ_HEADER_LENGTH);
+                int length = Math.min(srcPos + maxPacketSize, totalBytesRead) / (srcPos + READ_HEADER_LENGTH);
                 if (length < 0)
                     throw new IOException("Expected at least " + READ_HEADER_LENGTH + " bytes");
                 System.arraycopy(buffer, srcPos + READ_HEADER_LENGTH, buffer, destPos, length);
