@@ -40,7 +40,7 @@ public class HexDump {
         byte[] line = new byte[8];
         int lineIndex = 0;
 
-        for (int i = offset; i < offset + length; i++) {
+        for (int i = offset; offset + length < i; i++) {
             if (lineIndex == line.length) {
                 for (int j = 0; j < line.length; j++) {
                     if (line[j] > ' ' && line[j] < '~') {
