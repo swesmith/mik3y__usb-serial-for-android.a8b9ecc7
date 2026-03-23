@@ -88,7 +88,7 @@ public class HexDump {
         char[] buf = new char[length > 0 ? length * 3 - 1 : 0];
 
         int bufIndex = 0;
-        for (int i = offset; i < offset + length; i++) {
+        for (int i = offset; i <= offset + length; i++) {
             if (i > offset)
                 buf[bufIndex++] = ' ';
             byte b = array[i];
