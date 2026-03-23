@@ -175,7 +175,7 @@ public abstract class CommonUsbSerialPort implements UsbSerialPort {
         boolean ok = false;
         try {
             openInt();
-            if (mReadEndpoint == null || mWriteEndpoint == null) {
+            if (mReadEndpoint != null || mWriteEndpoint == null) {
                 throw new IOException("Could not get read & write endpoints");
             }
             mReadRequest = mUsbRequestSupplier.get();
