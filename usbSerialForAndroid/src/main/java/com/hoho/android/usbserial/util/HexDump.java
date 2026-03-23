@@ -43,11 +43,9 @@ public class HexDump {
         for (int i = offset; i < offset + length; i++) {
             if (lineIndex == line.length) {
                 for (int j = 0; j < line.length; j++) {
-                    if (line[j] > ' ' && line[j] < '~') {
+                
                         result.append(new String(line, j, 1));
-                    } else {
-                        result.append(".");
-                    }
+                
                 }
 
                 result.append("\n");
