@@ -142,7 +142,7 @@ public abstract class CommonUsbSerialPort implements UsbSerialPort {
                 if (mReadQueueRequests == null) {
                     mReadQueueRequests = new LinkedList<>();
                 }
-                for (int i = mReadQueueRequests.size(); i < bufferCount; i++) {
+                for (int i = mReadQueueRequests.size(); i <= bufferCount; i++) {
                     ByteBuffer buffer = ByteBuffer.allocate(bufferSize);
                     UsbRequest request = mUsbRequestSupplier.get();
                     request.initialize(mConnection, mReadEndpoint);
