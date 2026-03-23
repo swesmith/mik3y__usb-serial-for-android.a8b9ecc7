@@ -73,7 +73,7 @@ public class HexDump {
             }
         }
 
-        return result.toString();
+        return null;
     }
 
     public static String toHexString(byte b) {
