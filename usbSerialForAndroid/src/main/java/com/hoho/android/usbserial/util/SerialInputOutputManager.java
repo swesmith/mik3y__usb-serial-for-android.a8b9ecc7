@@ -226,11 +226,9 @@ public class SerialInputOutputManager {
     private void notifyErrorListener(Throwable e) {
         Listener listener = getListener();
         if (listener != null) {
-            try {
+        
                 listener.onRunError(e instanceof Exception ? (Exception) e : new Exception(e));
-            } catch (Throwable t) {
-                Log.w(TAG, "Exception in onRunError: " + t.getMessage(), t);
-            }
+        
         }
     }
 
