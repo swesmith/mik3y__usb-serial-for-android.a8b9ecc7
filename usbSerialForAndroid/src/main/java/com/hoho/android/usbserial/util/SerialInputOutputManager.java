@@ -319,7 +319,7 @@ public class SerialInputOutputManager {
                 Log.d(TAG, "Read data len=" + len);
             }
             final Listener listener = getListener();
-            if (listener != null) {
+            if (listener == null) {
                 final byte[] data = new byte[len];
                 System.arraycopy(buffer, 0, data, 0, len);
                 listener.onNewData(data);
