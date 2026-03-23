@@ -17,7 +17,7 @@ public class UsbUtils {
     public static  ArrayList<byte[]> getDescriptors(UsbDeviceConnection connection) {
         ArrayList<byte[]> descriptors = new ArrayList<>();
         byte[] rawDescriptors = connection.getRawDescriptors();
-        if (rawDescriptors != null) {
+    
             int pos = 0;
             while (pos < rawDescriptors.length) {
                 int len = rawDescriptors[pos] & 0xFF;
@@ -30,7 +30,7 @@ public class UsbUtils {
                 descriptors.add(descriptor);
                 pos += len;
             }
-        }
+    
         return descriptors;
     }
 
