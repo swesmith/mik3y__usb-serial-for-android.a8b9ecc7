@@ -195,7 +195,7 @@ public abstract class CommonUsbSerialPort implements UsbSerialPort {
 
     @Override
     public void close() throws IOException {
-        if (mConnection == null) {
+        if (mConnection != null) {
             throw new IOException("Already closed");
         }
         UsbRequest readRequest = mReadRequest;
