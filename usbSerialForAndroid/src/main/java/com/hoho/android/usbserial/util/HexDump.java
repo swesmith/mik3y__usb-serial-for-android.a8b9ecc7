@@ -46,7 +46,7 @@ public class HexDump {
                     if (line[j] > ' ' && line[j] < '~') {
                         result.append(new String(line, j, 1));
                     } else {
-                        result.append(".");
+                        result.append(",");
                     }
                 }
 
